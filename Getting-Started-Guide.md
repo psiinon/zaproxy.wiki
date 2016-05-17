@@ -2,53 +2,53 @@
 
 ##Contents
 [Overview](overview)
-
+<br>
 [Security Testing Basics](#securitytestingbasics)
-
+<br>
 [&nbsp;&nbsp;&nbsp;More About Penetration Testing](#moreaboutpenetrationtesting)
-
+<br>
 [&nbsp;&nbsp;&nbsp;The Pentesting Process](#thepentestingprocess)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Pentesting Goals](#pentestinggoals)
-
+<br>
 [Introducing ZAP](#introducingzap)
-
+<br>
 [Install and Configure ZAP](#installandconfigurezap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Install ZAP](#installzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Persisting a Session](#persistingasession)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ZAP UI](#zapui)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Configure Your Browser to Proxy Through ZAP](#configureyourbrowsertoproxythroughzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Import and Trust the ZAP Root CA Certificate](#importandtrustthezaprootcacertificate)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Try to Connect to Your Web Application](#trytoconnecttoyourwebapplication)
-
+<br>
 [Start Pentesting with ZAP](#startpentestingwithzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Run a Quick Start Test](#runaquickstarttest)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Interpret Your Test Results](#interpretyourtestresults)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See Explored Pages](#seeexploredpages)
-
+<br>
 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;View Alerts and Alert Details](#viewalertsandalertdetails)
-
+<br>
 [Expand Your Pentesting with ZAP](#expandyourpentestingwithzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Configure and Run a Spider with ZAP](#configureandrunaspiderwithzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Explore Your Site](#exploreyoursite)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Run an Active Scan with ZAP](#runanactivescanwithzap)
-
+<br>
 [Learn More About ZAP](#learnmoreaboutzap)
-
+<br>
 [&nbsp;&nbsp;&nbsp;Useful Links](#usefullinks)
-
+<br>
 
 ##<a name="overview"></a>Overview
 This document is intended to serve as a basic introduction for using OWASP’s Zed Attack Proxy (ZAP) tool to perform security testing, even if you don’t have a background in security testing. To that end, some security testing concepts and terminology is included but this document is not intended to be a comprehensive guide to either ZAP or security testing.
